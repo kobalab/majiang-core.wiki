@@ -1,1 +1,6 @@
-Welcome to the majiang-core wiki!
+# majiang-core
+麻雀基本ライブラリ
+
+## データ型
+
+## クラス
