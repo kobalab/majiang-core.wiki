@@ -8,3 +8,4 @@
 * [[牌譜]]
 
 ## クラス
+* [[Majiang.Shoupai]]
