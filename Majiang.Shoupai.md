@@ -100,12 +100,12 @@ Majiang.Shoupai.valid_mianzi('m231-') == 'm1-23'
 **check** が真の場合、少牌となる槓も例外を発生する。
 リーチ後の槓の正当性はチェックしない。
 
-### menqian()
+### menqian
 * *返り値* - boolean
 
 メンゼンの場合、true を返す。
 
-### lizhi()
+### lizhi
 * *返り値* - boolean
 
 リーチ後は true を返す。
