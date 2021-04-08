@@ -11,3 +11,4 @@
 ## クラス
 * [[Majiang.Shoupai]]
 * [[Majiang.Shan]]
+* [[Majiang.He]]
