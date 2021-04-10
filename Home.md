@@ -12,3 +12,4 @@
 * [[Majiang.Shoupai]]
 * [[Majiang.Shan]]
 * [[Majiang.He]]
+* [[Majiang.Util]]
