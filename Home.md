@@ -13,3 +13,4 @@
 * [[Majiang.Shan]]
 * [[Majiang.He]]
 * [[Majiang.Util]]
+* [[Majiang.Game]]
