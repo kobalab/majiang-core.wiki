@@ -15,6 +15,41 @@
 **players** で指定された4名で **rule** で指定されたルールにしたがい対局を行う。
 対局終了時に **callback** で指定した関数が呼ばれる。
 
+### static get_dapai()
+* **rule** - [[ルール]]
+* **shoupai** - [[Majiang.Shoupai]]
+* *返り値* - [[牌]] の配列
+
+[[Majiang.Shoupai#get_dapai]] を呼び出し、**rule** にしたがって **shoupai** から打牌可能な牌の一覧を返す。
+
+### static get_chi_mianzi()
+* **rule** - [[ルール]]
+* **shoupai** - [[Majiang.Shoupai]]
+* **p** - [[牌]]
+* **paishu** - number
+* *返り値* - [[面子]] の配列
+
+[[Majiang.Shoupai#get_chi_mianzi]] を呼び出し、**rule** にしたがって **shoupai** が **p** でチー可能な面子の一覧を返す。
+
+### static get_peng_mianzi()
+* **rule** - [[ルール]]
+* **shoupai** - [[Majiang.Shoupai]]
+* **p** - [[牌]]
+* **paishu** - number
+* *返り値* - [[面子]] の配列
+
+[[Majiang.Shoupai#get_peng_mianzi]] を呼び出し、**rule** にしたがって **shoupai** が **p** でポン可能な面子の一覧を返す。
+
+### static get_gang_mianzi()
+* **rule** - [[ルール]]
+* **shoupai** - [[Majiang.Shoupai]]
+* **p** - [[牌]]
+* **paishu** - number
+* *返り値* - [[面子]] の配列
+
+[[Majiang.Shoupai#get_gang_mianzi]] を呼び出し、**rule** にしたがって **shoupai** がカン可能な面子の一覧を返す。
+**p** が指定された場合は大明槓を、null の場合は暗槓と加槓が対象になる。
+
 ## インスタンス変数
 
 ### _players
