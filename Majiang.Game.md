@@ -30,6 +30,7 @@
 * *返り値* - [[面子]] の配列
 
 [[Majiang.Shoupai#get_chi_mianzi]] を呼び出し、**rule** にしたがって **shoupai** が **p** でチー可能な面子の一覧を返す。
+**paishu** には現在の残り牌数を指定すること。
 
 ### static get_peng_mianzi()
 * **rule** - [[ルール]]
@@ -39,6 +40,7 @@
 * *返り値* - [[面子]] の配列
 
 [[Majiang.Shoupai#get_peng_mianzi]] を呼び出し、**rule** にしたがって **shoupai** が **p** でポン可能な面子の一覧を返す。
+**paishu** には現在の残り牌数を指定すること。
 
 ### static get_gang_mianzi()
 * **rule** - [[ルール]]
@@ -49,6 +51,44 @@
 
 [[Majiang.Shoupai#get_gang_mianzi]] を呼び出し、**rule** にしたがって **shoupai** がカン可能な面子の一覧を返す。
 **p** が指定された場合は大明槓を、null の場合は暗槓と加槓が対象になる。
+**paishu** には現在の残り牌数を指定すること。
+
+### static allow_lizhi()
+* **rule** - [[ルール]]
+* **shoupai** - [[Majiang.Shoupai]]
+* **p** - [[牌]]
+* **paishu** - number
+* **defen** - number
+* *返り値* - [[牌]] or boolean
+
+**rule** にしたがって **shoupai** からリーチ可能か判定する。
+**p** が null のときはリーチ可能な打牌一覧を返す。
+**p** が [[牌]] のときは **p** を打牌してリーチ可能なら true を返す。
+**paishu** には現在の残り牌数、**defen** には現在の持ち点を指定すること。
+
+### static allow_hule()
+* **rule** - [[ルール]]
+* **shoupai** - [[Majiang.Shoupai]]
+* **p** - [[牌]]
+* **zhuangfeng** - number
+* **menfeng** - number
+* **hupai** - boolean
+* **neng_rong** - boolean
+* *返り値* - boolean
+
+**rule** にしたがって **shoupai** で和了可能か判定する。
+**p** が null のときはツモ和了可能なら true を返す。
+**p** が [[牌]] のときは **p** でロン和了可能なら true を返す。
+**zhuangfeng** には場風(``0``: 東、``1``: 南、``2``: 西、``3``: 北)、**menfeng** には自風、状況役があるときは **hupai** に true、フリテンのときは **neng_rong** に false を指定すること。
+
+### static allow_pingju()
+* **rule** - [[ルール]]
+* **shoupai** - [[Majiang.Shoupai]]
+* **diyizimo** - boolean
+* *返り値* - boolean
+
+**rule** にしたがって **shoupai** で九種九牌流局可能か判定する。
+第一ツモ順の場合は **diyizimo** に true を指定すること。
 
 ## インスタンス変数
 
