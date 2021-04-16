@@ -1,4 +1,3 @@
-# Majiang.Game
 局進行を実現するクラス
 
 インスタンス生成後、[[Majiang.Game#kaiju]] の呼び出しで対局を開始する。
