@@ -9,8 +9,8 @@
 * [[ルール]]
 
 ## クラス
-* [[Majiang.Shoupai]]
-* [[Majiang.Shan]]
-* [[Majiang.He]]
-* [[Majiang.Util]]
-* [[Majiang.Game]]
+* [[Majiang.Shoupai]] - 手牌を表現するクラス
+* [[Majiang.Shan]] - 牌山を表現するクラス
+* [[Majiang.He]] - 捨て牌を表現するクラス
+* [[Majiang.Util]] - シャンテン数計算、和了点計算ルーチン
+* [[Majiang.Game]] - 局進行を実現するクラス
