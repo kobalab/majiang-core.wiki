@@ -64,7 +64,7 @@
 * **p** - [[牌]]
 * **paishu** - number
 * **defen** - number
-* *返り値* - [[牌]] or boolean
+* *返り値* - [[牌]] の配列 or boolean
 
 **rule** にしたがって **shoupai** からリーチ可能か判定する。
 **p** が null のときはリーチ可能な打牌一覧を返す。
@@ -106,10 +106,10 @@
 ### _rule
 インスタンス生成時に指定された [[ルール]]。
 
-## _model
+### _model
 [[卓情報]]。
 
-## _view
+### _view
 [[卓情報]] を描画するクラス。
 [[Majiang.Game]] からは適切なタイミングでメソッドを呼び出して描画のきっかけを与える。
 
@@ -252,10 +252,67 @@ true の場合、[[Majiang.Game#next]] を呼び出しても処理を行わな�
 ### kaigang()
 開槓の局進行を行う。
 
+### hule()
+和了の局進行を行う。
+
+### pingju()
+* **name** - string
+* **shoupai** - [[牌姿]]
+
+流局の局進行を行う。
+**name** が指定された場合は途中流局とする。
+**shoupai** には流局時に公開した [[牌姿]] を指定する。
+
+### last()
+対局終了の判断を行う。
+
+### jieju()
+対局終了の処理を行う。
+
+### get_dapai()
+* *返り値* - [[牌]] の配列
+
+[[Majiang.Game#static-get_dapai]] を呼び出し、インスタンス変数 **_rule** にしたがって現在の手番の手牌から打牌可能な牌の一覧を返す。
+
+### get_chi_mianzi()
+* **l**  - number
+* *返り値* - [[面子]] の配列
+
+[[Majiang.Game#static-get_chi_mianzi]] を呼び出し、インスタンス変数 **_rule** にしたがって手番 **l** が現在の打牌でチー可能な面子の一覧を返す。
+
+### get_peng_mianzi()
+* **l**  - number
+* *返り値* - [[面子]] の配列
+
+[[Majiang.Game#static-get_peng_mianzi]] を呼び出し、インスタンス変数 **_rule** にしたがって手番 **l** が現在の打牌でポン可能な面子の一覧を返す。
+
+### get_gang_mianzi()
+* **l**  - number
+* *返り値* - [[面子]] の配列
+
+[[Majiang.Game#static-get_gang_mianzi]] を呼び出し、インスタンス変数 **_rule** にしたがってカン可能な面子の一覧を返す。**l** が指定された場合は大明槓、null の場合は暗槓と加槓が対象になる。
+
+### allow_lizhi()
+* **p** - [[牌]]
+* *返り値* - [[牌]] の配列 or boolean
+
+[[Majiang.Game#static-allow_lizhi]] を呼び出し、インスタンス変数 **_rule** にしたがってリーチ可能か判定する。 p が null のときはリーチ可能な打牌一覧を返す。 p が [[牌]] のときは p を打牌してリーチ可能なら true を返す。
+
+### allow_hule()
+* **l**  - number
+* *返り値* - boolean
+
+[[Majiang.Game#static-allow_hule]] を呼び出し、インスタンス変数 **_rule** にしたがって和了可能か判定する。 **l** が null のときは現在の手番がツモ和了可能なら true を返す。 **l** が指定された場合は手番 **l** がロン和了可能なら true を返す。
+
+### allow_pingju()
+* *返り値* - boolean
+
+[[Majiang.Game#static-allow_pingju]] を呼び出し、インスタンス変数 **_rule** にしたがって現在の手番が九種九牌流局可能か判定する。
+
 ### delay()
 * **callback** - function
 * **timeout** - number
 
 **timeout** で指定した時間(ms)休止した後に **callback** を呼び出す。
-ゲームに「タメ」を作るためにチー/ポンなどの発生のタイミングで呼び出される。
+ゲームに「タメ」を作るためにチー/ポンなどの発声のタイミングで呼び出される。
 **timeout** の指定がない場合は、インスタンス変数 **_speed** に応じて待ち時間を決定するが、最低でも 500ms は待ち合わせる。
