@@ -61,7 +61,7 @@
 
 ### zimo()
 * **zimo** - [[メッセージ#自摸]] (もしくは [[メッセージ#槓自摸]])
-* **gangzimo** - string
+* **gangzimo** - boolean
 
 **zimo** から [[卓情報]] を設定する。
 **gangzimo** が真の場合は槓自摸を表す。
@@ -164,7 +164,7 @@
 * **p** - [[牌]]
 * _返り値_ - boolean
 
-[ルール]] と [[卓情報]] を使用して [[Majiang.Game#static-allow_hule]] を呼び出し、**shoupai** で和了可能か判定する。
+[[ルール]] と [[卓情報]] を使用して [[Majiang.Game#static-allow_hule]] を呼び出し、**shoupai** で和了可能か判定する。
 **p** が null のときはツモ和了可能なら true を返す。
 **p** が牌のときは **p** でロン和了可能なら true を返す。
 
@@ -172,4 +172,4 @@
 * **shoupai** - [[Majiang.Shoupai]]
 * _返り値_ - boolean
 
-[ルール]] と [[卓情報]] を使用して [[Majiang.Game#static-allow_pingju]] を呼び出し、**shoupai** で九種九牌流局可能か判定する。 
+[[ルール]] と [[卓情報]] を使用して [[Majiang.Game#static-allow_pingju]] を呼び出し、**shoupai** で九種九牌流局可能か判定する。
