@@ -12,11 +12,12 @@
 ### constructor()
 * **players** - [[Majiang.Player]] の配列
 * **callback** - function
+  * **paipu** - [[牌譜]]
 * **rule** - [[ルール]]
 * **title** - string
 
 **players** で指定された4名を対局者とし、**rule** で指定されたルールにしたがい対局を行う。
-対局終了時に **callback** で指定した関数が呼ばれる。
+対局終了時に **callback** で指定した関数が呼ばれる(対局の牌譜が引数で渡される)。
 **title** で牌譜に残すタイトルを指定できる。
 **rule** を省略した場合は、``Majiang.rule()`` の呼び出しで得られるルールの初期値が採用される。
 
@@ -102,6 +103,8 @@
 インスタンス生成時に指定された [[Majiang.Player]] の配列。
 
 ### _callback
+* **paipu** - [[牌譜]]
+
 インスタンス生成時に指定された対局終了時に呼び出す関数。
 
 ### _rule
