@@ -65,6 +65,12 @@ Majiang.Shoupai.valid_mianzi('m231-') == 'm1-23'
 
 複製する。
 
+### fromString()
+* **paistr** - [[牌姿]]
+* *返り値* - this
+
+**paistr** で手牌を置き換える。
+
 ### zimo()
 * **p** - [[牌]]
 * **check** = true - boolean
