@@ -112,6 +112,12 @@
     供託を含めたその局の点数の収支。その局の東家から順に並べる。
     リーチ宣言による1000点減は収支に含めない。
 
+### hule_param()
+* **param** = {} - Object
+* *返り値* - Object
+
+**param** で指定された値を元に [[Majiang.Util#hule]] の第3パラメータに使用する場況情報を返す。
+
 ### hule_mianzi()
 * **shoupai** - [[Majiang.Shoupai]]
 * **rongpai** - [[牌]]
