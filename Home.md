@@ -1,4 +1,4 @@
-# majiang-core v0.1.10
+# majiang-core v0.2.0
 麻雀基本ライブラリ
 
 ## データ型
