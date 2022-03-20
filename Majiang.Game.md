@@ -237,6 +237,16 @@ true の場合、同期モードとなり、``setTimeout()`` による非同期�
 
 インスタンス変数 **_view** に **view** を設定する。
 
+### get speed()
+* *返り値* - number
+
+インスタンス変数 **_speed** を返す。
+
+### set speed()
+* **speed** - number
+
+インスタンス変数 **_speed** に **speed** を設定する。
+
 ## 内部メソッド
 
 ### next()
