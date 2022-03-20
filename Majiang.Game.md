@@ -191,7 +191,7 @@ true の場合、同期モードとなり、``setTimeout()`` による非同期�
 指定された速度 × 200(ms) で [[Majiang.Game#next]] を呼び出すことで局の進行速度を調整する。
 
 ### _wait
-ダイアログへの応答速度。初期値は 5000(ms)。
+ダイアログへの応答速度(ms)。初期値は 0。
 指定された時間後に [[Majiang.Game#next]] を呼び出す。
 
 ### _timeout_id
@@ -246,6 +246,11 @@ true の場合、同期モードとなり、``setTimeout()`` による非同期�
 * **speed** - number
 
 インスタンス変数 **_speed** に **speed** を設定する。
+
+### set wait()
+* **wait** - number
+
+インスタンス変数 **_wait** に **wait** を設定する。
 
 ## 内部メソッド
 
