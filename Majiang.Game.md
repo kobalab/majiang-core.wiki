@@ -125,7 +125,7 @@
 
 ### _reply
 対局者からの応答を格納する配列。
-[[Majiang.Game#call_players]] 呼び出し時に配列を生成し、[[Majiang.Game#next]] が応答を読み終えたときに破棄する。
+[[Majiang.Game#call_players]] 呼び出し時に配列を生成する。
 
 ### _max_jushu
 最終局(オーラス)の局数。東風戦の場合、初期値は ``3``。東南戦なら ``7``。
