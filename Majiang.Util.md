@@ -96,7 +96,7 @@
     fanshu:     3,
     damanguan:  null,
     defen:      5200,
-    fenpei:     [ -2000, 4000, -1000, -1000 ]
+    fenpei:     [ -2600, 6200, -1300, -1300 ]
 }
 ```
   * **hupai**:
