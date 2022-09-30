@@ -97,6 +97,15 @@
 **rule** にしたがって **shoupai** で九種九牌流局可能か判定する。
 第一ツモ順の場合は **diyizimo** に true を指定すること。
 
+### static allow_no_daopai()
+* **rule** - [[ルール]]
+* **shoupai** - [[Majiang.Shoupai]]
+* **paishu** - number
+* *返り値* - boolean
+
+**rule** にしたがって **shoupai** が「ノーテン宣言」可能か判定する。
+**paishu** には現在の残り牌数を指定すること。
+
 ## インスタンス変数
 
 ### _players
