@@ -179,6 +179,11 @@ _model に空の卓情報をもつインスタンスを生成する。
 
 [[ルール]] と [[卓情報]] を使用して [[Majiang.Game#static-allow_pingju]] を呼び出し、**shoupai** で九種九牌流局可能か判定する。
 
+### allow_no_daopai()
+* **shoupai** - [[Majiang.Shoupai]]
+* _返り値_ - boolean
+
+[[ルール]] と [[卓情報]] を使用して [[Majiang.Game#static-allow_no_daopai]] を呼び出し、**shoupai** で「テンパイ宣言」可能か判定する。
 
 ## 抽象メソッド
 以下のメソッドはサブクラスで実装する必要がある。
