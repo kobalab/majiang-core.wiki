@@ -261,6 +261,11 @@ true の場合、同期モードとなり、``setTimeout()`` による非同期�
 
 インスタンス変数 **_wait** に **wait** を設定する。
 
+### set handler()
+* **callback** - function
+
+**callback** を [[Majiang.Game#jieju]] から呼び出すように設定する。
+
 ## 内部メソッド
 
 ### next()
