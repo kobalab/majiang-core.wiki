@@ -16,5 +16,5 @@
 * [[Majiang.He]] - 捨て牌を表現するクラス
 * [[Majiang.Util]] - シャンテン数計算、和了点計算ルーチン
 * [[Majiang.Game]] - 局進行を実現するクラス
-* [[Majiang.Board]] - 牌譜もしくはメッセージから卓情報を生成するクラス
+* [[Majiang.Board]] - 卓情報を更新するクラス
 * [[Majiang.Player]] - 対局者を実現する基底クラス
