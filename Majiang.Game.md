@@ -207,6 +207,10 @@ true の場合、同期モードとなり、``setTimeout()`` による非同期�
 非同期で [[Majiang.Game#next]] を呼び出すタイマーのID。
 値が設定されていれば非同期呼出し待ちであり、``clearTimeout()`` を呼び出せば非同期呼出しをキャンセルできる。
 
+### _handler
+[[Majiang.Game#jieju]] から呼ぶ出される関数。
+[[Majiang.Game#set-handler]] で設定する。
+
 ## インスタンスメソッド
 
 ### kaiju()
