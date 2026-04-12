@@ -254,6 +254,11 @@ v1.4.0 で **_dwell** を使用するよう変更した。
 
 インスタンス変数 **_view** に **view** を設定する。
 
+### get view()
+* *返り値* - object
+
+インスタンス変数 **_view** を返す。
+
 ### set dwell()
 * **dwell**　- number
 
